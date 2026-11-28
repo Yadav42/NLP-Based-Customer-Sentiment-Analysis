@@ -222,8 +222,6 @@ Gradio Deployment
 
 # 👩‍💻 Author
 
-**Shaily Yadav**
+**Devansh Yadav**
 
-B.Tech CSE (AI & ML)
-
-Aspiring Data Analyst | Machine Learning Enthusiast | NLP Enthusiast
+B.Tech CSE
